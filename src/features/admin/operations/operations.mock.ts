@@ -1,0 +1,180 @@
+import type { LiveTableCard } from "./operations.types";
+
+export const ADMIN_OPERATIONS_ENDPOINTS = {
+  LIVE_SUMMARY: "/api/admin/operations/live",
+  REMIND_SHIFT: "/api/admin/operations/remind-shift",
+} as const;
+
+export const MOCK_LIVE_TABLES: LiveTableCard[] = [
+  {
+    id: "t-01",
+    name: "Bàn 01",
+    zone: "A",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "4 khách · 645.000 đ",
+    secondaryInfo: "32 phút · Đang ra món",
+  },
+  {
+    id: "t-02",
+    name: "Bàn 02",
+    zone: "A",
+    status: "empty",
+    statusLabel: "Trống",
+    primaryInfo: "4 chỗ ngồi",
+    secondaryInfo: "Sẵn sàng đón khách",
+  },
+  {
+    id: "t-03",
+    name: "Bàn 03",
+    zone: "A",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "2 khách · 310.000 đ",
+    secondaryInfo: "18 phút · Có món ready",
+    secondaryTone: "primary",
+  },
+  {
+    id: "t-04",
+    name: "Bàn 04",
+    zone: "A",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "6 khách · 1.180.000 đ",
+    secondaryInfo: "41 phút · Đủ món",
+  },
+  {
+    id: "t-05",
+    name: "Bàn 05",
+    zone: "A",
+    status: "checkout",
+    statusLabel: "Chờ TT",
+    primaryInfo: "3 khách · 425.000 đ",
+    secondaryInfo: "Chờ đối soát QR",
+    secondaryTone: "warning",
+  },
+  {
+    id: "t-06",
+    name: "Bàn 06",
+    zone: "A",
+    status: "cleaning",
+    statusLabel: "Chờ dọn",
+    primaryInfo: "4 chỗ ngồi",
+    secondaryInfo: "Đã thanh toán 3p trước",
+  },
+  {
+    id: "t-07",
+    name: "Bàn 07",
+    zone: "B",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "2 khách · 290.000 đ",
+    secondaryInfo: "Đang gọi hỗ trợ",
+    secondaryTone: "danger",
+  },
+  {
+    id: "t-08",
+    name: "Bàn 08",
+    zone: "B",
+    status: "empty",
+    statusLabel: "Trống",
+    primaryInfo: "6 chỗ ngồi",
+    secondaryInfo: "Sẵn sàng đón khách",
+  },
+  {
+    id: "t-09",
+    name: "Bàn 09",
+    zone: "B",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "5 khách · 760.000 đ",
+    secondaryInfo: "12 phút · Bếp đang nấu",
+  },
+  {
+    id: "t-10",
+    name: "Bàn 10",
+    zone: "B",
+    status: "checkout",
+    statusLabel: "Chờ TT",
+    primaryInfo: "2 khách · 310.000 đ",
+    secondaryInfo: "Yêu cầu tiền mặt",
+    secondaryTone: "warning",
+  },
+  {
+    id: "t-11",
+    name: "Bàn 11",
+    zone: "B",
+    status: "empty",
+    statusLabel: "Trống",
+    primaryInfo: "4 chỗ ngồi",
+    secondaryInfo: "Sẵn sàng đón khách",
+  },
+  {
+    id: "t-12",
+    name: "Bàn 12",
+    zone: "B",
+    status: "occupied",
+    statusLabel: "Có khách",
+    primaryInfo: "4 khách · 890.000 đ",
+    secondaryInfo: "16 phút · Chậm món",
+    secondaryTone: "danger",
+  },
+];
+
+export const MOCK_KITCHEN_QUEUE = [
+  {
+    id: "kq-1",
+    dish: "Bò bít tết sốt tiêu (x2)",
+    meta: "Bàn 12 · #ORD-1048",
+    elapsed: "16 phút",
+    tone: "danger" as const,
+  },
+  {
+    id: "kq-2",
+    dish: "Lẩu thái hải sản (x1)",
+    meta: "Bàn 09 · #ORD-1049",
+    elapsed: "8 phút",
+    tone: "info" as const,
+  },
+  {
+    id: "kq-3",
+    dish: "Trà đào cam sả (x3)",
+    meta: "Bàn 04 · #ORD-1050",
+    elapsed: "4 phút",
+    tone: "neutral" as const,
+  },
+];
+
+export const MOCK_WAITER_REQUESTS = [
+  {
+    id: "wr-1",
+    title: "Bàn 07 · Gọi nhân viên",
+    meta: "2 phút trước · Phạm Quốc Bảo",
+    badge: "Chờ xử lý",
+    tone: "danger" as const,
+  },
+  {
+    id: "wr-2",
+    title: "Bàn 03 · 2 món Ready",
+    meta: "1 phút trước · Chờ giao",
+    badge: "Sẵn sàng",
+    tone: "success" as const,
+  },
+];
+
+export const MOCK_CASHIER_PENDING = [
+  {
+    id: "cp-1",
+    title: "Bàn 05 · 425.000 đ",
+    meta: "Chuyển khoản QR · Lan Anh",
+    badge: "Đối soát",
+    tone: "warning" as const,
+  },
+  {
+    id: "cp-2",
+    title: "Bàn 10 · 310.000 đ",
+    meta: "Tiền mặt · Chờ thu tại bàn",
+    badge: "Tiền mặt",
+    tone: "info" as const,
+  },
+];

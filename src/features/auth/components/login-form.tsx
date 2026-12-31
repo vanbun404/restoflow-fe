@@ -98,6 +98,18 @@ export function LoginForm() {
         setTimeout(() => {
           router.push(ROUTES.ADMIN.DASHBOARD);
         }, 700);
+      } else if (result.user.role === "waiter") {
+        setTimeout(() => {
+          router.push(ROUTES.STAFF.DASHBOARD);
+        }, 700);
+      } else if (result.user.role === "kitchen") {
+        setTimeout(() => {
+          router.push(ROUTES.KITCHEN.QUEUE);
+        }, 700);
+      } else if (result.user.role === "cashier") {
+        setTimeout(() => {
+          router.push(ROUTES.CASHIER.STATION);
+        }, 700);
       }
     } catch (err) {
       setError(

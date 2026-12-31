@@ -1,0 +1,25 @@
+# RestoFlow Frontend — Danh sách thư viện (Node.js / npm)
+# Cách cài nhanh toàn bộ thư viện trong project:
+#   npm install
+#
+# Lưu ý: Mỗi khi thêm thư viện mới (npm install <ten-thu-vien>),
+# cần cập nhật thêm vào danh sách bên dưới để thành viên khác theo dõi.
+
+# --- Core Dependencies ---
+next@16.5.3
+react@19.3.1
+react-dom@19.3.1
+
+# --- UI, Icons & Charts (đã thêm mới) ---
+lucide-react@^1.96.0
+recharts@^3.11.3
+
+# --- Dev Dependencies ---
+tailwindcss@4.3.3
+@tailwindcss/turbopack@4.3.3
+typescript@^5
+eslint@^10
+eslint-config-next@16.5.3
+@types/node@^20
+@types/react@^19
+@types/react-dom@^19

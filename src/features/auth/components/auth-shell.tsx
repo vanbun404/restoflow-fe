@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { UtensilsCrossed } from "lucide-react";
+import { RestoFlowLogo } from "@/components/ui";
 
 interface AuthShellProps {
   subtitle: string;
@@ -18,9 +18,7 @@ export function AuthShell({
     <div className="min-h-screen flex flex-col items-center justify-center p-6 bg-light-background">
       {/* Brand Header */}
       <div className="flex items-center gap-3 mb-6">
-        <div className="w-11 h-11 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
-          <UtensilsCrossed className="w-6 h-6" strokeWidth={2} />
-        </div>
+        <RestoFlowLogo size={44} className="shadow-sm rounded-xl" />
         <div>
           <span className="font-headline text-headline-md text-light-on-surface block leading-tight">
             RestoFlow

@@ -20,6 +20,11 @@ export const ROUTES = {
   },
   STAFF: {
     DASHBOARD: "/staff",
+    TABLES: "/staff/tables",
+    TABLE_DETAIL: (id: string) => `/staff/tables/${id}`,
+    ORDER: "/staff/order",
+    REQUESTS: "/staff/requests",
+    READY: "/staff/ready",
   },
   KITCHEN: {
     QUEUE: "/kitchen",
@@ -29,5 +34,16 @@ export const ROUTES = {
   },
   GUEST: {
     QR_ENTRY: "/guest",
+    MENU: "/guest/menu",
+    DISH_DETAIL: (id: string) => `/guest/dishes/${id}`,
+    SEARCH: "/guest/search",
+    CART: "/guest/cart",
+    CONFIRM: "/guest/checkout-confirm",
+    ORDERS: "/guest/orders",
+    SUPPORT: "/guest/support",
+    AI: "/guest/ai",
+    PAYMENT: "/guest/payment",
+    PAYMENT_QR: "/guest/payment/qr",
+    PAYMENT_RESULT: "/guest/payment/result",
   },
 } as const;
